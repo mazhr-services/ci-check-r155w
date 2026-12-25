@@ -1,0 +1,2 @@
+VERIFY TAG=vdry HOST=76.13.167.31 USER=root RC=255
+OUT root@76.13.167.31: Permission denied (publickey,password).
